@@ -1,4 +1,3 @@
-<!-- ========================= 🔥 HEADER 🔥 ========================= -->
 
 
 <p align="center">
@@ -37,7 +36,7 @@
 ```text
 🎓 B.Tech CSE Student
 💻 Full Stack Developer
-🤖 Building AI-powered applications
+Building AI-powered applications
 ☁️  Exploring Cloud & scalable backends
 🧠 Passionate about DSA & Problem Solving
 🚀 Open Source • Startups • Innovative Products
