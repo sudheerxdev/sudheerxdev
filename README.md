@@ -42,11 +42,11 @@ Building AI-powered applications
 🚀 Open Source • Startups • Innovative Products
 ```
 
-- 🔭 **Working on:** AI-powered full-stack projects & recommendation systems
-- 🌱 **Learning:** System Design, Machine Learning & Cloud
-- 🤝 **Collaborate on:** Open Source, Startups & innovative tech
-- 💬 **Ask me about:** C++, DSA, Web Dev, AI & Full Stack
-- ⚡ **Fun fact:** I turn coffee into clean code and real products ☕
+-  **Working on:** AI-powered full-stack projects & recommendation systems
+-  **Learning:** System Design, Machine Learning & Cloud
+-  **Collaborate on:** Open Source, Startups & innovative tech
+-  **Ask me about:** C++, DSA, Web Dev, AI & Full Stack
+-  **Fun fact:** I turn coffee into clean code and real products ☕
 
 </td>
 <td width="42%" align="center" valign="middle">
