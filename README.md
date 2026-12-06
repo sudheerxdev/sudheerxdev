@@ -2,6 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0000,50:FF6B00,100:FFC300&height=230&section=header&text=Sudheer%20Yadav&fontSize=62&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=%F0%9F%94%A5%20Full%20Stack%20Developer%20%7C%20AI%20%26%20Cloud%20Enthusiast%20%F0%9F%94%A5&descAlignY=60&descSize=20" width="100%" />
 </p>
 
+
 <p align="center">
   <a href="https://github.com/sudheerxdev">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=FF8C00&center=true&vCenter=true&width=750&lines=Hello+World!+%F0%9F%91%8B;I'm+Sudheer+Yadav+%F0%9F%94%A5;Full+Stack+Developer+%F0%9F%92%BB;AI+%26+Cloud+Enthusiast+%E2%98%81%EF%B8%8F;DSA+%7C+Backend+%7C+System+Design+%F0%9F%9A%80" alt="Typing SVG" />
