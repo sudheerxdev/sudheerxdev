@@ -178,6 +178,10 @@ flowchart LR
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF0000,50:FF6B00,100:FFC300&height=3" width="100%" />
 
+
+
+![My PR Stats](https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=sudheerxdev)
+
 ## 🧠 Coding Profiles
 
 <p align="center">
