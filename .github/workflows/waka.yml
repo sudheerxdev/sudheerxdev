@@ -1,0 +1,27 @@
+# Is file ko is path pe rakhna:  .github/workflows/waka.yml
+#
+# Setup (ek baar):
+# 1. wakatime.com/settings/api-key se apni API key copy karo
+# 2. Repo -> Settings -> Secrets and variables -> Actions -> New repository secret
+#    Name: WAKATIME_API_KEY   Value: (aapki key)
+# 3. Actions tab -> "Waka Readme" -> Run workflow (pehli baar manually)
+
+name: Waka Readme
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # roz raat 12 baje (UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    name: Update README with WakaTime stats
+    runs-on: ubuntu-latest
+    steps:
+      - uses: athul/waka-readme@master
+        with:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          SHOW_TITLE: true
