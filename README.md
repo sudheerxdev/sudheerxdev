@@ -22,6 +22,7 @@
   <a href="mailto:sudheer01yadav2005@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=FF4DA6&color=0D1117&labelColor=0D1117" /></a>
   <a href="https://github.com/sudheerxdev"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF&color=0D1117&labelColor=0D1117" /></a>
   <a href="https://codeforces.com/profile/Sudheer_yadav01"><img src="https://img.shields.io/badge/Codeforces-0D1117?style=for-the-badge&logo=codeforces&logoColor=7C4DFF&color=0D1117&labelColor=0D1117" /></a>
+  <a href="https://leetcode.com/u/Sudheeryadav01/"><img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=FF4DA6&color=0D1117&labelColor=0D1117" /></a>
   <a href="https://wakatime.com/@52566d32-c1f0-47ed-b413-437d0ec4bf05"><img src="https://img.shields.io/badge/WakaTime-0D1117?style=for-the-badge&logo=wakatime&logoColor=00E5FF&color=0D1117&labelColor=0D1117" /></a>
 </p>
 
@@ -194,16 +195,16 @@ flowchart LR
 </p>
 
 <p align="center">
+  <a href="https://leetcode.com/u/Sudheeryadav01/">
+    <img width="650" src="https://leetcard.jacoblin.cool/Sudheeryadav01?theme=dark&font=Fira_Code&ext=heatmap&border=1&radius=12" alt="LeetCode Stats" />
+  </a>
+</p>
+
+<p align="center">
   <img width="650" src="https://github-stats-extended.vercel.app/api/wakatime?username=52566d32-c1f0-47ed-b413-437d0ec4bf05" alt="WakaTime Stats" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" />
-
-## 🏆 Trophies
-
-<p align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=sudheerxdev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies" />
-</p>
 
 ## 🐍 Contribution Snake
 
@@ -223,12 +224,9 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img width="700" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer Quote" />
+  <sub>💭 <i>"First, solve the problem. Then, write the code."</i> — John Johnson</sub>
 </p>
 
-<p align="center">
-  <i>⭐ Agar kaam pasand aaye to repos ko star zaroor karna! 🔥</i>
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=120&section=footer" width="100%" />
