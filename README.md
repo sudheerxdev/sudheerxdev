@@ -39,6 +39,10 @@
 
 ## 🔥 About Me
 
+<p align="center">
+  <img src="https://terminal-identity-opal.vercel.app/api?name=Sudheer+Yadav&username=sudheerxdev" width="100%" alt="Terminal Identity Card" />
+</p>
+
 <table align="center">
 <tr>
 <td width="58%" valign="top">
@@ -166,8 +170,12 @@ flowchart LR
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sudheerxdev&bg_color=0D1117&color=C9D1D9&line=7C4DFF&point=00E5FF&area=true&area_color=7C4DFF&hide_border=true" alt="Activity Graph" />
 </p>
 
-<details>
-<summary><b>📈 More stats (click to expand)</b></summary>
+<p align="center">
+  <img width="100%" src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=sudheerxdev&theme=custom&colors=0d1117,2e2a5e,5a3fc0,7c4dff,00e5ff&bg=0d1117&border=7c4dff&accent=00e5ff&stats=true" alt="3D Isometric Contributions" />
+</p>
+
+<details open>
+<summary><b>📈 More stats</b></summary>
 <br>
 
 <p align="center">
@@ -180,6 +188,26 @@ flowchart LR
 </p>
 
 </details>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" />
+
+## 📡 Live Dev Dashboard
+
+<!-- Ye cards .github/workflows/cards.yml se har 6 ghante me real data ke saath regenerate hote hain -->
+<p align="center">
+  <img src="./assets/github-card.svg" width="100%" alt="GitHub Overview" />
+</p>
+<p align="center">
+  <img src="./assets/coding-card.svg" width="100%" alt="LeetCode and Codeforces Stats" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" />
+
+## 🔀 Open Source Contributions
+
+<p align="center">
+  <img width="100%" src="https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=sudheerxdev&theme=dark&limit=6" alt="My PR Stats" />
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" />
 
@@ -200,9 +228,10 @@ flowchart LR
   </a>
 </p>
 
-<p align="center">
-  <img width="650" src="https://github-stats-extended.vercel.app/api/wakatime?username=52566d32-c1f0-47ed-b413-437d0ec4bf05" alt="WakaTime Stats" />
-</p>
+### ⏱️ Weekly Coding Activity <sub>(via WakaTime)</sub>
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=2" width="100%" />
 
@@ -226,7 +255,6 @@ flowchart LR
 <p align="center">
   <sub>💭 <i>"First, solve the problem. Then, write the code."</i> — John Johnson</sub>
 </p>
-
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=120&section=footer" width="100%" />
