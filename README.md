@@ -162,7 +162,6 @@ flowchart LR
 </p>
 
 <details>
-<summary><b>📈 More stats (click to expand)</b></summary>
 <br>
 
 <p align="center">
