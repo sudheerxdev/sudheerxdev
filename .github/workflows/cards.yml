@@ -1,0 +1,39 @@
+# Is file ko is path pe rakhna:  .github/workflows/cards.yml
+# Script ka path: scripts/generate_cards.py   (output: assets/*.svg)
+
+name: Update Profile Cards
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"     # har 6 ghante me
+  workflow_dispatch:           # manual run button
+  push:
+    paths:
+      - "scripts/generate_cards.py"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate cards
+        run: python scripts/generate_cards.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/*.svg
+          git diff --cached --quiet || git commit -m "chore: refresh profile cards"
+          git push
