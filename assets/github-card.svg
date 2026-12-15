@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="270" viewBox="0 0 840 270" role="img" aria-label="GitHub overview for sudheerxdev">
+<title>GitHub overview for sudheerxdev</title>
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#00E5FF"/><stop offset=".5" stop-color="#7C4DFF"/><stop offset="1" stop-color="#FF4DA6"/>
+  </linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#161B22"/>
+  </linearGradient>
+</defs>
+<style>
+  text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #C9D1D9; }
+  .mono { font-family: 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+  .title { font-size: 18px; font-weight: 700; fill: #FFFFFF; }
+  .muted { fill: #8B949E; font-size: 12px; }
+  .big { font-size: 36px; font-weight: 800; }
+  .label { fill: #8B949E; font-size: 13px; }
+  .fade { animation: fade .9s ease both; }
+  .d1 { animation-delay: .1s; } .d2 { animation-delay: .25s; }
+  .d3 { animation-delay: .4s; } .d4 { animation-delay: .55s; }
+  @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  .grow { transform-box: fill-box; transform-origin: left center; animation: grow 1.3s cubic-bezier(.2,.8,.2,1) both; }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  .pulse { animation: pulse 3s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .fade,.grow,.pulse { animation: none; } }
+</style>
+<rect x=".5" y=".5" width="839" height="269" rx="14" fill="url(#bg)" stroke="#30363D"/>
+<rect x="16" y="0" width="808" height="3" rx="1.5" fill="url(#g)" class="pulse"/>
+<g class="fade"><text x="32" y="46" class="title">GitHub Overview</text><text x="32" y="66" class="muted mono">@sudheerxdev · coding since 2025</text></g>
+<g class="fade d1"><text x="32" y="125" class="big" fill="url(#g)" style="fill:url(#g)">98</text><text x="32" y="148" class="label">Repositories</text></g>
+<g class="fade d2"><text x="232" y="125" class="big" fill="url(#g)" style="fill:url(#g)">646</text><text x="232" y="148" class="label">Stars earned</text></g>
+<g class="fade d3"><text x="432" y="125" class="big" fill="url(#g)" style="fill:url(#g)">5</text><text x="432" y="148" class="label">Forks</text></g>
+<g class="fade d4"><text x="632" y="125" class="big" fill="url(#g)" style="fill:url(#g)">23</text><text x="632" y="148" class="label">Followers</text></g>
+<text x="32" y="184" class="muted mono">TOP LANGUAGES · by repository count</text>
+<clipPath id="lb"><rect x="32" y="194" width="776" height="10" rx="5"/></clipPath>
+<rect x="32" y="194" width="776" height="10" rx="5" fill="#21262D"/>
+<g clip-path="url(#lb)"><rect x="32.0" y="194" width="232.8" height="10" fill="#00E5FF" class="grow" style="animation-delay:0.30s"/><rect x="264.8" y="194" width="133.0" height="10" fill="#7C4DFF" class="grow" style="animation-delay:0.45s"/><rect x="397.8" y="194" width="121.9" height="10" fill="#FF4DA6" class="grow" style="animation-delay:0.60s"/><rect x="519.8" y="194" width="110.9" height="10" fill="#B388FF" class="grow" style="animation-delay:0.75s"/><rect x="630.6" y="194" width="99.8" height="10" fill="#64FFDA" class="grow" style="animation-delay:0.90s"/><rect x="730.4" y="194" width="77.6" height="10" fill="#FF80AB" class="grow" style="animation-delay:1.05s"/></g>
+<g class="fade d1"><circle cx="37" cy="228" r="5" fill="#00E5FF"/><text x="48" y="232" class="label">JavaScript <tspan class="mono" style="fill:#C9D1D9">30.0%</tspan></text></g>
+<g class="fade d2"><circle cx="297" cy="228" r="5" fill="#7C4DFF"/><text x="308" y="232" class="label">TypeScript <tspan class="mono" style="fill:#C9D1D9">17.1%</tspan></text></g>
+<g class="fade d3"><circle cx="557" cy="228" r="5" fill="#FF4DA6"/><text x="568" y="232" class="label">HTML <tspan class="mono" style="fill:#C9D1D9">15.7%</tspan></text></g>
+<g class="fade d4"><circle cx="37" cy="250" r="5" fill="#B388FF"/><text x="48" y="254" class="label">C++ <tspan class="mono" style="fill:#C9D1D9">14.3%</tspan></text></g>
+<g class="fade d4"><circle cx="297" cy="250" r="5" fill="#64FFDA"/><text x="308" y="254" class="label">Java <tspan class="mono" style="fill:#C9D1D9">12.9%</tspan></text></g>
+<g class="fade d4"><circle cx="557" cy="250" r="5" fill="#FF80AB"/><text x="568" y="254" class="label">Python <tspan class="mono" style="fill:#C9D1D9">10.0%</tspan></text></g>
+<text x="808" y="256" text-anchor="end" class="muted mono" style="font-size:10px">updated 2026-12-15</text>
+</svg>
