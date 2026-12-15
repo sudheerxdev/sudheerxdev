@@ -23,7 +23,7 @@
   <a href="https://github.com/sudheerxdev"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF&color=0D1117&labelColor=0D1117" /></a>
   <a href="https://codeforces.com/profile/Sudheer_yadav01"><img src="https://img.shields.io/badge/Codeforces-0D1117?style=for-the-badge&logo=codeforces&logoColor=7C4DFF&color=0D1117&labelColor=0D1117" /></a>
   <a href="https://leetcode.com/u/Sudheeryadav01/"><img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=FF4DA6&color=0D1117&labelColor=0D1117" /></a>
-  <a href="https://wakatime.com/@52566d32-c1f0-47ed-b413-437d0ec4bf05"><img src="https://img.shields.io/badge/WakaTime-0D1117?style=for-the-badge&logo=wakatime&logoColor=00E5FF&color=0D1117&labelColor=0D1117" /></a>
+
 </p>
 
 <p align="center">
