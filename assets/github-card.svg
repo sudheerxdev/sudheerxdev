@@ -31,7 +31,7 @@
 <g class="fade d1"><text x="32" y="125" class="big" fill="url(#g)" style="fill:url(#g)">98</text><text x="32" y="148" class="label">Repositories</text></g>
 <g class="fade d2"><text x="232" y="125" class="big" fill="url(#g)" style="fill:url(#g)">646</text><text x="232" y="148" class="label">Stars earned</text></g>
 <g class="fade d3"><text x="432" y="125" class="big" fill="url(#g)" style="fill:url(#g)">5</text><text x="432" y="148" class="label">Forks</text></g>
-<g class="fade d4"><text x="632" y="125" class="big" fill="url(#g)" style="fill:url(#g)">22</text><text x="632" y="148" class="label">Followers</text></g>
+<g class="fade d4"><text x="632" y="125" class="big" fill="url(#g)" style="fill:url(#g)">23</text><text x="632" y="148" class="label">Followers</text></g>
 <text x="32" y="184" class="muted mono">TOP LANGUAGES · by repository count</text>
 <clipPath id="lb"><rect x="32" y="194" width="776" height="10" rx="5"/></clipPath>
 <rect x="32" y="194" width="776" height="10" rx="5" fill="#21262D"/>
