@@ -42,5 +42,5 @@
 <g class="fade d4"><circle cx="37" cy="250" r="5" fill="#B388FF"/><text x="48" y="254" class="label">C++ <tspan class="mono" style="fill:#C9D1D9">14.3%</tspan></text></g>
 <g class="fade d4"><circle cx="297" cy="250" r="5" fill="#64FFDA"/><text x="308" y="254" class="label">Java <tspan class="mono" style="fill:#C9D1D9">12.9%</tspan></text></g>
 <g class="fade d4"><circle cx="557" cy="250" r="5" fill="#FF80AB"/><text x="568" y="254" class="label">Python <tspan class="mono" style="fill:#C9D1D9">10.0%</tspan></text></g>
-<text x="808" y="256" text-anchor="end" class="muted mono" style="font-size:10px">updated 2026-12-21</text>
+<text x="808" y="256" text-anchor="end" class="muted mono" style="font-size:10px">updated 2026-12-22</text>
 </svg>

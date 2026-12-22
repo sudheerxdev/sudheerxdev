@@ -37,5 +37,5 @@
 <g class="fade d1"><text x="470" y="128" class="big" style="fill:url(#g);font-size:48px">Unrated</text><text x="470" y="150" class="label">current rating · Unrated</text></g>
 <g class="fade d3"><rect x="470" y="182" width="338" height="9" rx="4.5" fill="#21262D"/><rect x="470" y="182" width="0.0" height="9" rx="4.5" fill="url(#g)" class="grow" style="animation-delay:.6s"/><text x="470" y="212" class="muted mono" style="font-size:11px">0</text><text x="808" y="212" text-anchor="end" class="muted mono" style="font-size:11px">3000</text></g>
 <g class="fade d4"><text x="470" y="236" class="label">Peak <tspan class="mono" style="fill:#C9D1D9">—</tspan> · —</text></g>
-<text x="808" y="256" text-anchor="end" class="muted mono" style="font-size:10px">updated 2026-12-21</text>
+<text x="808" y="256" text-anchor="end" class="muted mono" style="font-size:10px">updated 2026-12-22</text>
 </svg>
