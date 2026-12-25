@@ -1,4 +1,4 @@
-<!-- ═══════════════ HEADER ═══════════════ -->
+<!-- ═══════════════ HEADER ═══════════════ -
 <!-- Palette: Cyan #00E5FF • Violet #7C4DFF • Pink #FF4DA6 • Canvas #0D1117 • Border #30363D -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7C4DFF,100:FF4DA6&height=240&section=header&text=Sudheer%20Yadav&fontSize=62&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%20%26%20Cloud%20Enthusiast%20%E2%80%A2%20Problem%20Solver&descAlignY=58&descSize=18" width="100%" />
