@@ -31,7 +31,7 @@
 <g class="fade d1"><text x="32" y="125" class="big" fill="url(#g)" style="fill:url(#g)">98</text><text x="32" y="148" class="label">Repositories</text></g>
 <g class="fade d2"><text x="232" y="125" class="big" fill="url(#g)" style="fill:url(#g)">646</text><text x="232" y="148" class="label">Stars earned</text></g>
 <g class="fade d3"><text x="432" y="125" class="big" fill="url(#g)" style="fill:url(#g)">5</text><text x="432" y="148" class="label">Forks</text></g>
-<g class="fade d4"><text x="632" y="125" class="big" fill="url(#g)" style="fill:url(#g)">24</text><text x="632" y="148" class="label">Followers</text></g>
+<g class="fade d4"><text x="632" y="125" class="big" fill="url(#g)" style="fill:url(#g)">25</text><text x="632" y="148" class="label">Followers</text></g>
 <text x="32" y="184" class="muted mono">TOP LANGUAGES · by repository count</text>
 <clipPath id="lb"><rect x="32" y="194" width="776" height="10" rx="5"/></clipPath>
 <rect x="32" y="194" width="776" height="10" rx="5" fill="#21262D"/>
@@ -42,5 +42,5 @@
 <g class="fade d4"><circle cx="37" cy="250" r="5" fill="#B388FF"/><text x="48" y="254" class="label">C++ <tspan class="mono" style="fill:#C9D1D9">14.3%</tspan></text></g>
 <g class="fade d4"><circle cx="297" cy="250" r="5" fill="#64FFDA"/><text x="308" y="254" class="label">Java <tspan class="mono" style="fill:#C9D1D9">12.9%</tspan></text></g>
 <g class="fade d4"><circle cx="557" cy="250" r="5" fill="#FF80AB"/><text x="568" y="254" class="label">Python <tspan class="mono" style="fill:#C9D1D9">10.0%</tspan></text></g>
-<text x="808" y="256" text-anchor="end" class="muted mono" style="font-size:10px">updated 2026-12-29</text>
+<text x="808" y="256" text-anchor="end" class="muted mono" style="font-size:10px">updated 2026-12-30</text>
 </svg>
